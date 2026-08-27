@@ -33,10 +33,13 @@
 
 I'm **Sailesh S**, a Python Full Stack Developer focused on building modern, scalable, and intelligent applications. My work spans full-stack web development, machine learning, and generative AI — with a growing focus on LLMs, RAG pipelines, and cloud-native deployment.
 
-- 🔭 Currently building AI-powered full-stack applications
-- 🌱 Deepening my skills in LLMs, RAG, and vector databases
-- ⚙️ Learning DevOps practices for scalable, production-ready systems
-- 💬 Open to collaborating on Python, ML, and GenAI projects
+<img src="https://img.shields.io/badge/Building-AI%20Powered%20Full%20Stack%20Apps-4B8BBE?style=flat-square&logo=python&logoColor=white"/>
+<br>
+<img src="https://img.shields.io/badge/Learning-LLMs%20%7C%20RAG%20%7C%20Vector%20DBs-412991?style=flat-square&logo=openai&logoColor=white"/>
+<br>
+<img src="https://img.shields.io/badge/Exploring-DevOps%20%26%20Production%20Systems-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<br>
+<img src="https://img.shields.io/badge/Open%20To-Python%20%7C%20ML%20%7C%20GenAI%20Collabs-10A37F?style=flat-square&logo=github&logoColor=white"/>
 
 <br clear="right"/>
 
@@ -56,13 +59,24 @@ I'm **Sailesh S**, a Python Full Stack Developer focused on building modern, sca
 
 <img src="https://skillicons.dev/icons?i=django,flask" />
 
-REST APIs · Authentication (JWT) · CRUD applications · Third-party API integration · Database integration
+<img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT%20Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/CRUD%20Apps-4B8BBE?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/API%20Integration-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Database%20Integration-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 **Machine Learning & AI**
 
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
 
-Machine learning · Deep learning · NLP · Generative AI · LLMs · RAG pipelines · AI chatbots · Vector databases
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-0F9D58?style=flat-square&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG%20Pipelines-10A37F?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Chatbots-FF4081?style=flat-square&logo=chatbot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vector%20Databases-4F46E5?style=flat-square&logo=pinecone&logoColor=white"/>
 
 **Data Science**
 
@@ -72,13 +86,21 @@ Machine learning · Deep learning · NLP · Generative AI · LLMs · RAG pipelin
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql" />
 
-SQL · Joins & subqueries · Aggregate functions · Database design · Normalization · Query optimization
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Joins%20%26%20Subqueries-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Aggregate%20Functions-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Database%20Design-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Normalization-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Query%20Optimization-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
 
 **DevOps & Cloud**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,aws,terraform,jenkins,linux" />
 
-Docker Compose · CI/CD pipelines · Automation · Cloud deployment
+<img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Automation-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloud%20Deployment-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
 
 ---
 
@@ -86,7 +108,7 @@ Docker Compose · CI/CD pipelines · Automation · Cloud deployment
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SAILESH2508&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SAILESH2508&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" />
 <img height="180" src="https://streak-stats.demolab.com/?user=SAILESH2508&theme=tokyonight&hide_border=true" />
 
 </div>
@@ -123,19 +145,25 @@ Docker Compose · CI/CD pipelines · Automation · Cloud deployment
 
 ## Current Focus
 
-- **Full Stack:** Python · Django · Flask · React
-- **AI / ML:** Machine Learning · Deep Learning
-- **GenAI:** LLMs · RAG · Vector Databases
-- **Data:** Data Science · SQL · Data Engineering
-- **DevOps & Cloud:** Docker · CI/CD · AWS
+<div align="center">
+
+<img src="https://img.shields.io/badge/Full%20Stack-Python%20%7C%20Django%20%7C%20Flask%20%7C%20React-4B8BBE?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%2FML-Machine%20Learning%20%7C%20Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/GenAI-LLMs%20%7C%20RAG%20%7C%20Vector%20DBs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data-Science%20%7C%20SQL%20%7C%20Engineering-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/DevOps%20%26%20Cloud-Docker%20%7C%20CI%2FCD%20%7C%20AWS-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+</div>
 
 ---
 
 ## Experience & Education
 
-- 🎓 *Degree, Institution — Year* *(e.g. B.Tech in Computer Science, XYZ University, 2022–2026)*
-- 💼 *Role, Company/Internship — Duration* *(add if applicable)*
-- 🏆 *Certifications: e.g. AWS Cloud Practitioner, Machine Learning Specialization, etc.*
+<img src="https://img.shields.io/badge/Education-Degree%2C%20Institution%2C%20Year-4B8BBE?style=flat-square&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Experience-Role%2C%20Company%2C%20Duration-2496ED?style=flat-square&logo=briefcase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Certifications-AWS%20%7C%20ML%20Specialization-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+
+*(Replace the placeholder text in each badge above with your actual degree, role, and certifications.)*
 
 > Fill in with your actual education, internships, and certifications for a complete profile.
 
@@ -176,6 +204,6 @@ If you find my work useful, consider giving my repositories a ⭐ — it helps a
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer&animation=fadeIn"/>
 
-**Thanks for visiting my profile!**
+<img src="https://img.shields.io/badge/Thanks%20for%20Visiting-Have%20a%20Great%20Day!-36BCF7?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
