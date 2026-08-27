@@ -97,6 +97,28 @@ Docker Compose · CI/CD pipelines · Automation · Cloud deployment
 
 </div>
 
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SAILESH2508&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
+
+---
+
+## Featured Projects
+
+<div align="center">
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[Portfolio Website](https://portfolio-sailesh-s-11.vercel.app/)** | Personal portfolio showcasing my projects, skills, and experience | React · Vercel |
+| *Project Name* | *Short one-line description of what it does* | *Tech used* |
+| *Project Name* | *Short one-line description of what it does* | *Tech used* |
+
+</div>
+
+> Replace the placeholder rows above with your own repos — pin your best work here so visitors see it immediately.
+
 ---
 
 ## Current Focus
@@ -106,6 +128,30 @@ Docker Compose · CI/CD pipelines · Automation · Cloud deployment
 - **GenAI:** LLMs · RAG · Vector Databases
 - **Data:** Data Science · SQL · Data Engineering
 - **DevOps & Cloud:** Docker · CI/CD · AWS
+
+---
+
+## Experience & Education
+
+- 🎓 *Degree, Institution — Year* *(e.g. B.Tech in Computer Science, XYZ University, 2022–2026)*
+- 💼 *Role, Company/Internship — Duration* *(add if applicable)*
+- 🏆 *Certifications: e.g. AWS Cloud Practitioner, Machine Learning Specialization, etc.*
+
+> Fill in with your actual education, internships, and certifications for a complete profile.
+
+---
+
+## Support
+
+<div align="center">
+
+If you find my work useful, consider giving my repositories a ⭐ — it helps a lot!
+
+<a href="https://www.buymeacoffee.com/">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/>
+</a>
+
+</div>
 
 ---
 
