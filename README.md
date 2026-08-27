@@ -1,43 +1,25 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SAILESH%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20Full%20Stack%20Developer%20%7C%20ML%20%7C%20GenAI%20%7C%20DevOps&descAlignY=55&descSize=18"/>
-
-</div>
-
-<!-- ===================== TYPING ANIMATION ===================== -->
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Sailesh%20S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20Full%20Stack%20Developer%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=55&descSize=17"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Python+Full+Stack+Developer;Machine+Learning+Enthusiast;Generative+AI+Explorer;React+%7C+Django+%7C+Flask+Developer;DevOps+%26+Cloud+Learner;Building+Scalable+AI-Powered+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Python+Full+Stack+Developer;Machine+Learning+Enthusiast;Generative+AI+%26+RAG+Explorer;React+%7C+Django+%7C+Flask+Developer;DevOps+%26+Cloud+Learner" alt="Typing SVG" />
 </a>
 
-</div>
-
 <br>
-
----
-
-<!-- ===================== SOCIAL LINKS ===================== -->
-<div align="center">
 
 <a href="https://portfolio-sailesh-s-11.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-FF6B35?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/SAILESH2508">
   <img src="https://img.shields.io/badge/GitHub-SAILESH2508-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/sailesh-s-825293276/">
   <img src="https://img.shields.io/badge/LinkedIn-Sailesh%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=SAILESH2508&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 
@@ -45,187 +27,69 @@
 
 ---
 
-# 👨‍💻 About Me
+## About Me
 
-<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-Hi! I'm **Sailesh S**, a passionate **Python Full Stack Developer** interested in building modern, scalable, and intelligent applications.
+I'm **Sailesh S**, a Python Full Stack Developer focused on building modern, scalable, and intelligent applications. My work spans full-stack web development, machine learning, and generative AI — with a growing focus on LLMs, RAG pipelines, and cloud-native deployment.
 
-<div align="left">
-
-![Full Stack](https://img.shields.io/badge/Full%20Stack%20Development-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
-
-![ML](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-![GenAI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-![RAG](https://img.shields.io/badge/LLMs%20%26%20RAG-7C3AED?style=for-the-badge&logo=langchain&logoColor=white)
-
-![Data](https://img.shields.io/badge/Data%20Science-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-![Docker](https://img.shields.io/badge/Docker%20%26%20DevOps-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![AWS](https://img.shields.io/badge/AWS%20%26%20Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-![CI/CD](https://img.shields.io/badge/CI%2FCD%20%26%20Automation-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
+- 🔭 Currently building AI-powered full-stack applications
+- 🌱 Deepening my skills in LLMs, RAG, and vector databases
+- ⚙️ Learning DevOps practices for scalable, production-ready systems
+- 💬 Open to collaborating on Python, ML, and GenAI projects
 
 <br clear="right"/>
 
 ---
 
-# 🛠️ Tech Stack
+## Tech Stack
 
-## 💻 Programming Languages
-
-<div align="center">
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,js,php" />
 
-</div>
-
----
-
-## 🌐 Frontend Development
-
-<div align="center">
+**Frontend**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
 
-</div>
-
----
-
-## ⚙️ Backend Development
-
-<div align="center">
+**Backend**
 
 <img src="https://skillicons.dev/icons?i=django,flask" />
 
-</div>
+REST APIs · Authentication (JWT) · CRUD applications · Third-party API integration · Database integration
 
-<div align="center">
-
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-![Authentication](https://img.shields.io/badge/Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-![CRUD Apps](https://img.shields.io/badge/CRUD%20Apps-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
-
-![API Integration](https://img.shields.io/badge/API%20Integration-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-![Database Integration](https://img.shields.io/badge/Database%20Integration-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
----
-
-# 🤖 Machine Learning & AI
-
-<div align="center">
+**Machine Learning & AI**
 
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
 
-</div>
+Machine learning · Deep learning · NLP · Generative AI · LLMs · RAG pipelines · AI chatbots · Vector databases
 
-<div align="center">
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-![Data Science](https://img.shields.io/badge/Data%20Science-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-![NLP](https://img.shields.io/badge/NLP-0F9D58?style=for-the-badge&logo=googlescholar&logoColor=white)
-
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white)
-
-![RAG](https://img.shields.io/badge/RAG-10A37F?style=for-the-badge&logo=langchain&logoColor=white)
-
-![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-FF4081?style=for-the-badge&logo=chatbot&logoColor=white)
-
-![Vector Databases](https://img.shields.io/badge/Vector%20Databases-4F46E5?style=for-the-badge&logo=pinecone&logoColor=white)
-
-![AI API Integration](https://img.shields.io/badge/AI%20API%20Integration-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-</div>
-
-### 📊 Data Science Libraries
-
-<div align="center">
+**Data Science**
 
 <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
 
-</div>
-
----
-
-# 🗄️ Databases
-
-<div align="center">
+**Databases**
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql" />
 
-</div>
+SQL · Joins & subqueries · Aggregate functions · Database design · Normalization · Query optimization
 
-<div align="center">
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-![Joins & Subqueries](https://img.shields.io/badge/Joins%20%26%20Subqueries-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Aggregate Functions](https://img.shields.io/badge/Aggregate%20Functions-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-![Database Design](https://img.shields.io/badge/Database%20Design-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-![Normalization](https://img.shields.io/badge/Normalization-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Query Optimization](https://img.shields.io/badge/Query%20Optimization-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-</div>
-
----
-
-# ⚙️ DevOps & Cloud
-
-<div align="center">
+**DevOps & Cloud**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,aws,terraform,jenkins,linux" />
 
-</div>
-
-<div align="center">
-
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-![Automation](https://img.shields.io/badge/Automation-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-![Deployment](https://img.shields.io/badge/Deployment-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-</div>
+Docker Compose · CI/CD pipelines · Automation · Cloud deployment
 
 ---
 
-# 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=SAILESH2508&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-
 <img height="180" src="https://streak-stats.demolab.com/?user=SAILESH2508&theme=tokyonight&hide_border=true" />
 
 </div>
-
----
-
-# 📈 Contribution Activity
 
 <div align="center">
 
@@ -235,107 +99,37 @@ Hi! I'm **Sailesh S**, a passionate **Python Full Stack Developer** interested i
 
 ---
 
-# 🎯 Current Focus
+## Current Focus
 
-<div align="center">
-
-![Full Stack](https://img.shields.io/badge/Full%20Stack-Python%20%7C%20Django%20%7C%20Flask%20%7C%20React-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
-
-![AI/ML](https://img.shields.io/badge/AI%2FML-Machine%20Learning%20%7C%20Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-![GenAI](https://img.shields.io/badge/GenAI-LLMs%20%7C%20RAG-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-![Data](https://img.shields.io/badge/Data-Science%20%7C%20SQL%20%7C%20Engineering-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-![DevOps](https://img.shields.io/badge/DevOps-Docker%20%7C%20CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![Cloud](https://img.shields.io/badge/Cloud-AWS%20%7C%20Deployment-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-</div>
+- **Full Stack:** Python · Django · Flask · React
+- **AI / ML:** Machine Learning · Deep Learning
+- **GenAI:** LLMs · RAG · Vector Databases
+- **Data:** Data Science · SQL · Data Engineering
+- **DevOps & Cloud:** Docker · CI/CD · AWS
 
 ---
 
-# 📚 Currently Learning
-
-<div align="center">
-
-![Advanced Machine Learning](https://img.shields.io/badge/Advanced%20Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-![Generative AI & LLMs](https://img.shields.io/badge/Generative%20AI%20%26%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-![RAG & Vector DBs](https://img.shields.io/badge/RAG%20%26%20Vector%20DBs-10A37F?style=for-the-badge&logo=langchain&logoColor=white)
-
-![Data Science & Engineering](https://img.shields.io/badge/Data%20Science%20%26%20Engineering-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-![Docker & DevOps](https://img.shields.io/badge/Docker%20%26%20DevOps-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![AWS & Cloud](https://img.shields.io/badge/AWS%20%26%20Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-</div>
-
----
-
-# 💡 Developer Mindset
-
-<div align="center">
-
-> 💻 **Code with Purpose**
->
-> 🧠 **Learn Continuously**
->
-> 🤖 **Build with AI**
->
-> ⚙️ **Automate Everything**
->
-> 🚀 **Deploy with Confidence**
-
-</div>
-
----
-
-# 🌐 Portfolio
-
-<div align="center">
-
-<a href="https://portfolio-sailesh-s-11.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-FF6B35?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br><br>
-
-**https://portfolio-sailesh-s-11.vercel.app/**
-
-</div>
-
----
-
-# 📬 Connect With Me
+## Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/SAILESH2508">
   <img src="https://img.shields.io/badge/GitHub-SAILESH2508-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/sailesh-s-825293276/">
   <img src="https://img.shields.io/badge/LinkedIn-Sailesh%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://portfolio-sailesh-s-11.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-FF6B35?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
 
----
-
 <!-- ===================== FOOTER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer&animation=fadeIn"/>
 
-### ⭐ Thanks for visiting my profile!
-
-### 💻 Build • 🤖 Learn • ⚙️ Automate • 🚀 Innovate
+**Thanks for visiting my profile!**
 
 </div>
