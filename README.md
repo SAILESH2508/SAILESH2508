@@ -130,40 +130,6 @@ I'm **Sailesh S**, a final-year Computer Science student (SIET, Coimbatore) and 
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-## 📊 GitHub Analytics
-
-<table>
-<tr>
-<td width="55%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=SAILESH2508&show_icons=true&theme=radical&hide_border=true&bg_color=1a1a2e&cache_seconds=1800" />
-</td>
-<td width="45%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAILESH2508&layout=compact&theme=radical&hide_border=true&bg_color=1a1a2e&cache_seconds=1800" />
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=SAILESH2508&theme=radical&hide_border=true&background=1a1a2e" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SAILESH2508&theme=radical&hide_border=true&bg_color=1a1a2e&area=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SAILESH2508&theme=radical&no-frame=true&row=1&column=6" />
-
-</div>
-
----
-
 <!-- ===================== FEATURED PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
