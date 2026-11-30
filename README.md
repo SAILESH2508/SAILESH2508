@@ -289,7 +289,6 @@ PMG Matriculation Higher Secondary School, Coimbatore
 <img src="https://img.shields.io/badge/AI%2FML-Machine%20Learning%20%7C%20Deep%20Learning-1a1a2e?style=for-the-badge&logo=tensorflow&logoColor=FF6B35"/>
 <img src="https://img.shields.io/badge/GenAI-LLMs%20%7C%20RAG%20%7C%20Vector%20DBs-1a1a2e?style=for-the-badge&logo=openai&logoColor=FF6B35"/>
 <img src="https://img.shields.io/badge/Data-Science%20%7C%20SQL%20%7C%20Engineering-1a1a2e?style=for-the-badge&logo=numpy&logoColor=FF6B35"/>
-<img src="https://img.shields.io/badge/DevOps%20%26%20Cloud-Docker%20%7C%20CI%2FCD%20%7C%20AWS-1a1a2e?style=for-the-badge&logo=docker&logoColor=FF6B35"/>
 
 </div>
 
